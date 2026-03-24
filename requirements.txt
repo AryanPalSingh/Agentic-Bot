@@ -1,0 +1,14 @@
+# Telegram bot
+python-telegram-bot==21.6
+
+# Embeddings (local, no GPU needed)
+sentence-transformers==3.3.1
+
+# Vector store
+chromadb==0.5.23
+
+# LLM (OpenAI compatible — swap base_url for local Ollama)
+openai==1.57.4
+
+# Utilities
+python-dotenv==1.0.1
